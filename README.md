@@ -11,8 +11,8 @@
                                                                       |  
            add                            one task notify one thread  |
   tasks --------> threadpool's tasks ----------------------------------
-                            'notify all thread' and 'worker is joinable'
-  when threadpool destroy ------------------------------------------------>  workers join
+                            'notify all thread' and 'thread is joinable'
+  when threadpool destroy ------------------------------------------------>  threads join
 </pre>
 
 ## Some data type
